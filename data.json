@@ -1,0 +1,15 @@
+{
+  "last_checked": "2026-12-04T06:00:00Z",
+  "target_date": "2034-01-01T00:00:00Z",
+  "last_shift_days": 0,
+  "summary": "Výchozí stav nastaven podle současného vědeckého konsenzu pro dosažení kryptograficky relevantního kvantového počítače (CRQC).",
+  "sources": [],
+  "history": [
+    {
+      "date": "2026-12-04",
+      "shift_days": 0,
+      "target_date": "2034-01-01",
+      "reason": "Inicializace odpočtu Q-Day."
+    }
+  ]
+}
