@@ -1,19 +1,25 @@
 {
-  "last_checked": "2026-12-05T05:44:49Z",
-  "target_date": "2033-12-27T00:00:00Z",
+  "last_checked": "2026-12-05T15:04:05Z",
+  "target_date": "2033-12-22T00:00:00Z",
   "last_shift_days": -5,
-  "summary": "Q-Day se mírně přiblížil kvůli reálnému pokroku v oblasti korekce chyb a úspěšnému propojení procesorů s GPU pro on-the-fly korekce (systém Helios od Quantinuum), přestože k prolomení RSA-2048 zatím nedošlo.",
+  "summary": "Pokrok společnosti Quantinuum v oblasti GPU-akcelerované kvantové korekce chyb a správa 8 logických qubitů z 30 fyzických představují hmatatelný technický krok kupředu, nikoliv však okamžité prolomení RSA.",
   "sources": [
+    {
+      "title": "Quantinuum Shares Rise After GPU Error-Correction Milestone | TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/68686"
+    },
     {
       "title": "Quantinuum stock rallies after fault-tolerant computing milestone",
       "url": "https://cryptobriefing.com/quantinuum-stock-rallies-error-correction-milestone"
-    },
-    {
-      "title": "Quantinuum leads the quantum error correction race, but revenue lags far behind",
-      "url": "https://cryptobriefing.com/quantinuum-error-correction-record-revenue-losses"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-05",
+      "shift_days": -5,
+      "target_date": "2033-12-22",
+      "reason": "Pokrok společnosti Quantinuum v oblasti GPU-akcelerované kvantové korekce chyb a správa 8 logických qubitů z 30 fyzických představují hmatatelný technický krok kupředu, nikoliv však okamžité prolomení RSA."
+    },
     {
       "date": "2026-12-05",
       "shift_days": -5,
