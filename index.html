@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q-Day Odpočet</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #111827;
+      --border: #1f2937;
+      --accent: #38bdf8;
+      --danger: #f87171;
+      --safe: #34d399;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #0f172a, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+    .container { max-width: 820px; width: 100%; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    h1 { font-size: 2.2rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .subtitle { color: var(--muted); margin-top: 0.5rem; font-size: 0.95rem; }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .unit {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 0.5rem;
+      text-align: center;
+    }
+    .unit .num {
+      font-family: ui-monospace, SFMono-Regular, monospace;
+      font-size: 2.2rem;
+      font-weight: 700;
+      display: block;
+    }
+    .unit .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .badge {
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+    .badge.closer { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
+    .badge.further { background: rgba(52, 211, 153, 0.15); color: var(--safe); }
+    .badge.neutral { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+
+    h2 { font-size: 1.1rem; margin-bottom: 0.75rem; color: var(--accent); }
+    .summary { line-height: 1.6; margin-bottom: 1rem; }
+    .sources { list-style: none; }
+    .sources li { margin-bottom: 0.4rem; }
+    .sources a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    .sources a:hover { text-decoration: underline; }
+
+    .history-item {
+      border-top: 1px solid var(--border);
+      padding: 0.75rem 0;
+      font-size: 0.9rem;
+    }
+    .history-item:first-child { border-top: none; padding-top: 0; }
+    .history-head { display: flex; justify-content: space-between; margin-bottom: 0.25rem; color: var(--muted); font-size: 0.8rem; }
+
+    @media (max-width: 600px) {
+      .countdown { grid-template-columns: repeat(3, 1fr); }
+      .unit .num { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Q-Day Countdown</h1>
+      <p class="subtitle">Odhadovaný čas do prolomení šifrování RSA-2048 kvantovým počítačem</p>
+    </header>
+
+    <div class="countdown">
+      <div class="unit"><span class="num" id="years">--</span><span class="label">Let</span></div>
+      <div class="unit"><span class="num" id="days">--</span><span class="label">Dní</span></div>
+      <div class="unit"><span class="num" id="hours">--</span><span class="label">Hodin</span></div>
+      <div class="unit"><span class="num" id="minutes">--</span><span class="label">Minut</span></div>
+      <div class="unit"><span class="num" id="seconds">--</span><span class="label">Sekund</span></div>
+    </div>
+
+    <div class="card">
+      <div class="meta-row">
+        <span>Cílové datum: <strong id="target-date-text">--</strong></span>
+        <span id="shift-badge" class="badge neutral">Načítám...</span>
+      </div>
+      <h2>Poslední hlášení agenta</h2>
+      <p class="summary" id="summary">Načítání dat...</p>
+      <ul class="sources" id="sources"></ul>
+      <div class="meta-row" style="margin-top: 1rem; margin-bottom: 0;">
+        <span>Poslední kontrola: <span id="last-checked">--</span></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Historie posunů</h2>
+      <div id="history"></div>
+    </div>
+  </div>
+
+  <script>
+    let targetTimestamp = null;
+
+    function updateTimer() {
+      if (!targetTimestamp) return;
+      const diff = Math.max(0, targetTimestamp - Date.now());
+      const sec = Math.floor(diff / 1000);
+
+      const years = Math.floor(sec / (365.25 * 86400));
+      const remAfterYears = sec - Math.floor(years * 365.25 * 86400);
+      const days = Math.floor(remAfterYears / 86400);
+      const hours = Math.floor((remAfterYears % 86400) / 3600);
+      const minutes = Math.floor((remAfterYears % 3600) / 60);
+      const seconds = remAfterYears % 60;
+
+      document.getElementById("years").textContent = years;
+      document.getElementById("days").textContent = days;
+      document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    async function loadData() {
+      const res = await fetch("data.json?t=" + Date.now());
+      const data = await res.json();
+
+      targetTimestamp = new Date(data.target_date).getTime();
+      document.getElementById("target-date-text").textContent =
+        new Date(data.target_date).toLocaleDateString("cs-CZ");
+      document.getElementById("last-checked").textContent =
+        new Date(data.last_checked).toLocaleString("cs-CZ");
+      document.getElementById("summary").textContent = data.summary;
+
+      const badge = document.getElementById("shift-badge");
+      const s = data.last_shift_days;
+      if (s < 0) {
+        badge.className = "badge closer";
+        badge.textContent = `Poslední posun: ${s} dní (blíže)`;
+      } else if (s > 0) {
+        badge.className = "badge further";
+        badge.textContent = `Poslední posun: +${s} dní (dále)`;
+      } else {
+        badge.className = "badge neutral";
+        badge.textContent = "Poslední posun: beze změny";
+      }
+
+      const sourcesEl = document.getElementById("sources");
+      sourcesEl.innerHTML = (data.sources || []).map(src =>
+        `<li>→ <a href="${src.url}" target="_blank" rel="noopener">${src.title}</a></li>`
+      ).join("");
+
+      const historyEl = document.getElementById("history");
+      historyEl.innerHTML = (data.history || []).map(item => `
+        <div class="history-item">
+          <div class="history-head">
+            <span>${item.date}</span>
+            <span>Posun: ${item.shift_days > 0 ? "+" : ""}${item.shift_days} dní (cíl ${item.target_date})</span>
+          </div>
+          <div>${item.reason}</div>
+        </div>
+      `).join("");
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
