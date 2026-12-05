@@ -1,0 +1,38 @@
+name: Daily Q-Day Check
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-qday:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repozitáře
+        uses: actions/checkout@v4
+
+      - name: Nastavení Pythonu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalace balíčků
+        run: pip install -r requirements.txt
+
+      - name: Spuštění Q-Day agenta
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python agent.py
+
+      - name: Uložení změn do repozitáře
+        run: |
+          git config user.name "Q-Day Agent"
+          git config user.email "agent@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "Aktualizace Q-Day odpočtu"
+          git push
