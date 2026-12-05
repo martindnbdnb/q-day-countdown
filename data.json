@@ -1,10 +1,25 @@
 {
-  "last_checked": "2026-12-04T06:00:00Z",
-  "target_date": "2034-01-01T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Výchozí stav nastaven podle současného vědeckého konsenzu pro dosažení kryptograficky relevantního kvantového počítače (CRQC).",
-  "sources": [],
+  "last_checked": "2026-12-05T05:44:49Z",
+  "target_date": "2033-12-27T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Q-Day se mírně přiblížil kvůli reálnému pokroku v oblasti korekce chyb a úspěšnému propojení procesorů s GPU pro on-the-fly korekce (systém Helios od Quantinuum), přestože k prolomení RSA-2048 zatím nedošlo.",
+  "sources": [
+    {
+      "title": "Quantinuum stock rallies after fault-tolerant computing milestone",
+      "url": "https://cryptobriefing.com/quantinuum-stock-rallies-error-correction-milestone"
+    },
+    {
+      "title": "Quantinuum leads the quantum error correction race, but revenue lags far behind",
+      "url": "https://cryptobriefing.com/quantinuum-error-correction-record-revenue-losses"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-05",
+      "shift_days": -5,
+      "target_date": "2033-12-27",
+      "reason": "Q-Day se mírně přiblížil kvůli reálnému pokroku v oblasti korekce chyb a úspěšnému propojení procesorů s GPU pro on-the-fly korekce (systém Helios od Quantinuum), přestože k prolomení RSA-2048 zatím nedošlo."
+    },
     {
       "date": "2026-12-04",
       "shift_days": 0,
