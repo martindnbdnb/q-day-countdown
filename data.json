@@ -1,15 +1,25 @@
 {
-  "last_checked": "2026-12-06T09:04:25Z",
+  "last_checked": "2026-12-06T15:03:49Z",
   "target_date": "2033-12-20T00:00:00Z",
-  "last_shift_days": -2,
-  "summary": "Pokrok v kódování logických qubitů (např. Quantinuum Helios s živou korekcí chyb) mírně urychluje vývoj fault-tolerantních systémů, přičemž panika kolem matematických slabostí vyvolala tlak na rychlejší migraci.",
+  "last_shift_days": 0,
+  "summary": "Zprávy se zabývají především virálními fámami o prolomení RSA-2048 pomocí AI a následnou panikou na trzích, nikoliv reálným fyzikálním průlomem v kvantových počítačích s korekcí chyb. Žádný ověřený pokrok v oblasti logických qubitů nebyl předložen.",
   "sources": [
     {
-      "title": "7 of the most notable advances in quantum computing in 2026",
-      "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026"
+      "title": "AI Drives Global Lock Replacement Wave: How Does the Crypto Industry Without After-Sales Service Adapt?",
+      "url": "https://eu.36kr.com/en/p/4099223600727049"
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-06",
+      "shift_days": 0,
+      "target_date": "2033-12-20",
+      "reason": "Zprávy se zabývají především virálními fámami o prolomení RSA-2048 pomocí AI a následnou panikou na trzích, nikoliv reálným fyzikálním průlomem v kvantových počítačích s korekcí chyb. Žádný ověřený pokrok v oblasti logických qubitů nebyl předložen."
+    },
     {
       "date": "2026-12-06",
       "shift_days": -2,
