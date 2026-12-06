@@ -1,19 +1,21 @@
 {
-  "last_checked": "2026-12-05T15:04:05Z",
-  "target_date": "2033-12-22T00:00:00Z",
-  "last_shift_days": -5,
-  "summary": "Pokrok společnosti Quantinuum v oblasti GPU-akcelerované kvantové korekce chyb a správa 8 logických qubitů z 30 fyzických představují hmatatelný technický krok kupředu, nikoliv však okamžité prolomení RSA.",
+  "last_checked": "2026-12-06T09:04:25Z",
+  "target_date": "2033-12-20T00:00:00Z",
+  "last_shift_days": -2,
+  "summary": "Pokrok v kódování logických qubitů (např. Quantinuum Helios s živou korekcí chyb) mírně urychluje vývoj fault-tolerantních systémů, přičemž panika kolem matematických slabostí vyvolala tlak na rychlejší migraci.",
   "sources": [
     {
-      "title": "Quantinuum Shares Rise After GPU Error-Correction Milestone | TokenPost",
-      "url": "https://www.tokenpost.com/news/technology/68686"
-    },
-    {
-      "title": "Quantinuum stock rallies after fault-tolerant computing milestone",
-      "url": "https://cryptobriefing.com/quantinuum-stock-rallies-error-correction-milestone"
+      "title": "7 of the most notable advances in quantum computing in 2026",
+      "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-06",
+      "shift_days": -2,
+      "target_date": "2033-12-20",
+      "reason": "Pokrok v kódování logických qubitů (např. Quantinuum Helios s živou korekcí chyb) mírně urychluje vývoj fault-tolerantních systémů, přičemž panika kolem matematických slabostí vyvolala tlak na rychlejší migraci."
+    },
     {
       "date": "2026-12-05",
       "shift_days": -5,
