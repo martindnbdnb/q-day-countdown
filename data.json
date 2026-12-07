@@ -1,19 +1,25 @@
 {
-  "last_checked": "2026-12-06T15:03:49Z",
-  "target_date": "2033-12-20T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Zprávy se zabývají především virálními fámami o prolomení RSA-2048 pomocí AI a následnou panikou na trzích, nikoliv reálným fyzikálním průlomem v kvantových počítačích s korekcí chyb. Žádný ověřený pokrok v oblasti logických qubitů nebyl předložen.",
+  "last_checked": "2026-12-07T16:15:47Z",
+  "target_date": "2033-12-15T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Pokroky v kvantové korekci chyb u firem jako Quantinuum a IBM (v rámci programu DARPA) spolu s optimalizací qLDPC kódů mírně přibližují realizaci fault-tolerantních logických qubitů.",
   "sources": [
     {
-      "title": "AI Drives Global Lock Replacement Wave: How Does the Crypto Industry Without After-Sales Service Adapt?",
-      "url": "https://eu.36kr.com/en/p/4099223600727049"
+      "title": "IBM advances to Stage C of DARPA's quantum benchmarking program",
+      "url": "https://cryptobriefing.com/ibm-darpa-quantum-benchmarking-stage-c"
     },
     {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+      "title": "Quantinuum Fault Tolerance and Quantum Computing Valuations",
+      "url": "https://innotechinsider.com/future-tech/quantinuum-valuation-quantum-fault-tolerance-milestone"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-07",
+      "shift_days": -5,
+      "target_date": "2033-12-15",
+      "reason": "Pokroky v kvantové korekci chyb u firem jako Quantinuum a IBM (v rámci programu DARPA) spolu s optimalizací qLDPC kódů mírně přibližují realizaci fault-tolerantních logických qubitů."
+    },
     {
       "date": "2026-12-06",
       "shift_days": 0,
