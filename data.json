@@ -1,19 +1,29 @@
 {
-  "last_checked": "2026-12-07T16:15:47Z",
-  "target_date": "2033-12-15T00:00:00Z",
+  "last_checked": "2026-12-07T16:52:46Z",
+  "target_date": "2033-12-10T00:00:00Z",
   "last_shift_days": -5,
-  "summary": "Pokroky v kvantové korekci chyb u firem jako Quantinuum a IBM (v rámci programu DARPA) spolu s optimalizací qLDPC kódů mírně přibližují realizaci fault-tolerantních logických qubitů.",
+  "summary": "Pokrok v oblasti kvantové korekce chyb u společnosti Quantinuum a nové efektivní metody dekódování (qLDPC a klastrové dekodéry) publikované na arXiv mírně přibližují realizaci fault-tolerantního kvantového počítání.",
   "sources": [
-    {
-      "title": "IBM advances to Stage C of DARPA's quantum benchmarking program",
-      "url": "https://cryptobriefing.com/ibm-darpa-quantum-benchmarking-stage-c"
-    },
     {
       "title": "Quantinuum Fault Tolerance and Quantum Computing Valuations",
       "url": "https://innotechinsider.com/future-tech/quantinuum-valuation-quantum-fault-tolerance-milestone"
+    },
+    {
+      "title": "[arXiv] Cluster Decoders Part I: Near-Optimality on the Surface Code",
+      "url": "https://arxiv.org/abs/2612.06400"
+    },
+    {
+      "title": "[arXiv] Stochastic Decoding of Quantum LDPC Codes",
+      "url": "https://arxiv.org/abs/2612.06457"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-07",
+      "shift_days": -5,
+      "target_date": "2033-12-10",
+      "reason": "Pokrok v oblasti kvantové korekce chyb u společnosti Quantinuum a nové efektivní metody dekódování (qLDPC a klastrové dekodéry) publikované na arXiv mírně přibližují realizaci fault-tolerantního kvantového počítání."
+    },
     {
       "date": "2026-12-07",
       "shift_days": -5,
