@@ -1,23 +1,16 @@
 {
-  "last_checked": "2026-12-07T16:52:46Z",
+  "last_checked": "2026-12-08T11:09:39Z",
   "target_date": "2033-12-10T00:00:00Z",
-  "last_shift_days": -5,
-  "summary": "Pokrok v oblasti kvantové korekce chyb u společnosti Quantinuum a nové efektivní metody dekódování (qLDPC a klastrové dekodéry) publikované na arXiv mírně přibližují realizaci fault-tolerantního kvantového počítání.",
-  "sources": [
-    {
-      "title": "Quantinuum Fault Tolerance and Quantum Computing Valuations",
-      "url": "https://innotechinsider.com/future-tech/quantinuum-valuation-quantum-fault-tolerance-milestone"
-    },
-    {
-      "title": "[arXiv] Cluster Decoders Part I: Near-Optimality on the Surface Code",
-      "url": "https://arxiv.org/abs/2612.06400"
-    },
-    {
-      "title": "[arXiv] Stochastic Decoding of Quantum LDPC Codes",
-      "url": "https://arxiv.org/abs/2612.06457"
-    }
-  ],
+  "last_shift_days": 0,
+  "summary": "Dnešní zprávy se zabývají financováním start-upů, politickými apelem a neurčitými spekulacemi o AI a kryptografii bez konkrétního technického průlomu v oblasti fyzických kvantových počítačů nebo korekce chyb.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-08",
+      "shift_days": 0,
+      "target_date": "2033-12-10",
+      "reason": "Dnešní zprávy se zabývají financováním start-upů, politickými apelem a neurčitými spekulacemi o AI a kryptografii bez konkrétního technického průlomu v oblasti fyzických kvantových počítačů nebo korekce chyb."
+    },
     {
       "date": "2026-12-07",
       "shift_days": -5,
