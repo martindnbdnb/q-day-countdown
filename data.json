@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-08T11:09:39Z",
-  "target_date": "2033-12-10T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy se zabývají financováním start-upů, politickými apelem a neurčitými spekulacemi o AI a kryptografii bez konkrétního technického průlomu v oblasti fyzických kvantových počítačů nebo korekce chyb.",
-  "sources": [],
+  "last_checked": "2026-12-09T11:09:30Z",
+  "target_date": "2033-12-05T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Atom Computing dosáhl sub-threshold výkonu s plnou end-to-end korekcí chyb na neutrálních atomech, což představuje reálný technický krok kupředu k fault-tolerantním systémům.",
+  "sources": [
+    {
+      "title": "Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation | citybiz",
+      "url": "https://www.citybiz.co/article/943314/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-09",
+      "shift_days": -5,
+      "target_date": "2033-12-05",
+      "reason": "Atom Computing dosáhl sub-threshold výkonu s plnou end-to-end korekcí chyb na neutrálních atomech, což představuje reálný technický krok kupředu k fault-tolerantním systémům."
+    },
     {
       "date": "2026-12-08",
       "shift_days": 0,
