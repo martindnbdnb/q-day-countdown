@@ -1,10 +1,16 @@
 {
-  "last_checked": "2026-12-09T22:33:06Z",
+  "last_checked": "2026-12-11T00:18:54Z",
   "target_date": "2033-12-05T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Zprávy obsahují především mediální šum a spekulace o prolomení šifrování pomocí AI, popřípadě teoretické studie a finanční zprávy bez prokazatelného fyzického průlomu v korekci chyb a škálování logických qubitů.",
+  "summary": "Dnešní zprávy obsahují především finanční odhady IBM, marketingové oznámení Googlu o instalaci systému pro MIT a obecné zpravodajství o migraci na PQC. Žádný z článků nepřináší ověřený fyzikální průlom v oblasti logických qubitů či korekce chyb, který by reálně posunul datum Q-Day.",
   "sources": [],
   "history": [
+    {
+      "date": "2026-12-11",
+      "shift_days": 0,
+      "target_date": "2033-12-05",
+      "reason": "Dnešní zprávy obsahují především finanční odhady IBM, marketingové oznámení Googlu o instalaci systému pro MIT a obecné zpravodajství o migraci na PQC. Žádný z článků nepřináší ověřený fyzikální průlom v oblasti logických qubitů či korekce chyb, který by reálně posunul datum Q-Day."
+    },
     {
       "date": "2026-12-09",
       "shift_days": 0,
