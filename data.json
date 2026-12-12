@@ -1,15 +1,25 @@
 {
-  "last_checked": "2026-12-12T11:09:31Z",
-  "target_date": "2033-11-30T00:00:00Z",
+  "last_checked": "2026-12-12T23:11:53Z",
+  "target_date": "2033-11-25T00:00:00Z",
   "last_shift_days": -5,
-  "summary": "Google představil čip Willow s 105 fyzickými qubity a prokázal podtřídovou korekci chyb, kdy zvětšování polí snižuje chybovost namísto její kumulace.",
+  "summary": "Nové odhady optimalizace algoritmů snižují nároky na hardware pro prolomení RSA-2048 pod 1 milion fyzických qubitů a francouzský program PROQCIMA posouvá chybovou korekci do další fáze.",
   "sources": [
     {
-      "title": "Is Alphabet (GOOGL) the Best Quantum Computing Stock to Buy Before 2027?",
-      "url": "https://www.bignewsnetwork.com/news/279498237/is-alphabet-googl-the-best-quantum-computing-stock-to-buy-before-2027"
+      "title": "Q-Day: When Will Quantum Computers Break Encryption?",
+      "url": "https://brandefense.io/pqc/learn/q-day-and-crqc"
+    },
+    {
+      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme - Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-12",
+      "shift_days": -5,
+      "target_date": "2033-11-25",
+      "reason": "Nové odhady optimalizace algoritmů snižují nároky na hardware pro prolomení RSA-2048 pod 1 milion fyzických qubitů a francouzský program PROQCIMA posouvá chybovou korekci do další fáze."
+    },
     {
       "date": "2026-12-12",
       "shift_days": -5,
