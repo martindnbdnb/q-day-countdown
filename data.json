@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-12T00:36:49Z",
-  "target_date": "2033-12-05T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze standardní přehledy, PR oznámení a teoretické arXiv studie o kvantové korekci chyb a kryptografii, aniž by přinesly hmatatelný, ověřený průlom v počtu logických qubitů schopných prolomit RSA-2048.",
-  "sources": [],
+  "last_checked": "2026-12-12T11:09:31Z",
+  "target_date": "2033-11-30T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Google představil čip Willow s 105 fyzickými qubity a prokázal podtřídovou korekci chyb, kdy zvětšování polí snižuje chybovost namísto její kumulace.",
+  "sources": [
+    {
+      "title": "Is Alphabet (GOOGL) the Best Quantum Computing Stock to Buy Before 2027?",
+      "url": "https://www.bignewsnetwork.com/news/279498237/is-alphabet-googl-the-best-quantum-computing-stock-to-buy-before-2027"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-12",
+      "shift_days": -5,
+      "target_date": "2033-11-30",
+      "reason": "Google představil čip Willow s 105 fyzickými qubity a prokázal podtřídovou korekci chyb, kdy zvětšování polí snižuje chybovost namísto její kumulace."
+    },
     {
       "date": "2026-12-12",
       "shift_days": 0,
