@@ -1,19 +1,16 @@
 {
-  "last_checked": "2026-12-12T23:11:53Z",
+  "last_checked": "2026-12-13T11:09:36Z",
   "target_date": "2033-11-25T00:00:00Z",
-  "last_shift_days": -5,
-  "summary": "Nové odhady optimalizace algoritmů snižují nároky na hardware pro prolomení RSA-2048 pod 1 milion fyzických qubitů a francouzský program PROQCIMA posouvá chybovou korekci do další fáze.",
-  "sources": [
-    {
-      "title": "Q-Day: When Will Quantum Computers Break Encryption?",
-      "url": "https://brandefense.io/pqc/learn/q-day-and-crqc"
-    },
-    {
-      "title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme - Quantum Computing Report",
-      "url": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme"
-    }
-  ],
+  "last_shift_days": 0,
+  "summary": "Dnešní zprávy obsahují pouze obecné přehledy, PR články a diskuze o známých problémech error-correction a Shorova algoritmu bez konkrétního technického průlomu.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-13",
+      "shift_days": 0,
+      "target_date": "2033-11-25",
+      "reason": "Dnešní zprávy obsahují pouze obecné přehledy, PR články a diskuze o známých problémech error-correction a Shorova algoritmu bez konkrétního technického průlomu."
+    },
     {
       "date": "2026-12-12",
       "shift_days": -5,
