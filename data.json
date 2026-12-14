@@ -1,10 +1,25 @@
 {
-  "last_checked": "2026-12-13T22:56:19Z",
-  "target_date": "2033-11-25T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy nepřinášejí žádný nový experimentální průlom v oblasti logických qubitů ani v praktickém prolomení RSA-2048, jde o standardní diskuze, starší predikce a obecné zmínky o korekci chyb.",
-  "sources": [],
+  "last_checked": "2026-12-14T11:09:29Z",
+  "target_date": "2033-11-20T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Pokroky v potlačování chyb na povrchových kódech (Google) a revidované, nižší odhady počtu qubitů nutných k prolomení šifrování mírně přibližují reálný Q-Day.",
+  "sources": [
+    {
+      "title": "THIS IS WILD 🤯 Google says it has cracked a quantum computing ...",
+      "url": "https://www.instagram.com/p/Dg5dXczEj_C"
+    },
+    {
+      "title": "In 2019, breaking RSA-2048 was estimated to need 20 million qubits. ...",
+      "url": "https://www.instagram.com/p/Dg5UuPDkrZC"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-14",
+      "shift_days": -5,
+      "target_date": "2033-11-20",
+      "reason": "Pokroky v potlačování chyb na povrchových kódech (Google) a revidované, nižší odhady počtu qubitů nutných k prolomení šifrování mírně přibližují reálný Q-Day."
+    },
     {
       "date": "2026-12-13",
       "shift_days": 0,
