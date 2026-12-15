@@ -1,19 +1,16 @@
 {
-  "last_checked": "2026-12-15T03:47:26Z",
+  "last_checked": "2026-12-15T11:09:28Z",
   "target_date": "2033-11-18T00:00:00Z",
-  "last_shift_days": -2,
-  "summary": "Nové studie na arXivu týkající se optimalizace dekodérů pro povrchové kódy a kvantových lokálně opravitelných kódů mírně posouvají vpřed efektivitu korekce chyb, zbytek zpráv tvoří běžné mediální analýzy a PR.",
-  "sources": [
-    {
-      "title": "[arXiv] Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
-      "url": "https://arxiv.org/abs/2612.17631"
-    },
-    {
-      "title": "[arXiv] Quantum Locally Repairable Codes from Bicycle Codes",
-      "url": "https://arxiv.org/abs/2612.17450"
-    }
-  ],
+  "last_shift_days": 0,
+  "summary": "Dnešní zprávy obsahují buď sociální sítě a spekulace bez technického základu, nebo obecné přehledové články a standardní inženýrské milníky, které nepředstavují bezprostřední průlom v oblasti logických qubitů a korekce chyb nutné pro prolomení RSA-2048.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-15",
+      "shift_days": 0,
+      "target_date": "2033-11-18",
+      "reason": "Dnešní zprávy obsahují buď sociální sítě a spekulace bez technického základu, nebo obecné přehledové články a standardní inženýrské milníky, které nepředstavují bezprostřední průlom v oblasti logických qubitů a korekce chyb nutné pro prolomení RSA-2048."
+    },
     {
       "date": "2026-12-15",
       "shift_days": -2,
