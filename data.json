@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-15T11:09:28Z",
-  "target_date": "2033-11-18T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují buď sociální sítě a spekulace bez technického základu, nebo obecné přehledové články a standardní inženýrské milníky, které nepředstavují bezprostřední průlom v oblasti logických qubitů a korekce chyb nutné pro prolomení RSA-2048.",
-  "sources": [],
+  "last_checked": "2026-12-16T02:59:23Z",
+  "target_date": "2033-11-13T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Pokrok v reálném dekódování chyb pomocí GPU u společnosti Quantinuum a stabilní výsledky povrchových kódů naznačují postupné zrychlování vývoje chybově odolných systémů.",
+  "sources": [
+    {
+      "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation ...",
+      "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-16",
+      "shift_days": -5,
+      "target_date": "2033-11-13",
+      "reason": "Pokrok v reálném dekódování chyb pomocí GPU u společnosti Quantinuum a stabilní výsledky povrchových kódů naznačují postupné zrychlování vývoje chybově odolných systémů."
+    },
     {
       "date": "2026-12-15",
       "shift_days": 0,
