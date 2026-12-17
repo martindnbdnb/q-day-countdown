@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-16T18:05:17Z",
+  "last_checked": "2026-12-17T11:09:33Z",
   "target_date": "2033-11-13T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Zprávy obsahují pouze marketingové nástroje (Q-Day clock), sociální sítě a obecné vzdělávací články o Shorově algoritmu bez doloženého fyzikálního průlomu v oblasti chybou korektovaných logických qubitů pro RSA-2048.",
-  "sources": [],
+  "summary": "Většina zpráv jsou pouze rekapitulace známých hrozeb a fámy o prolomení RSA-2048, které se nepotvrdily. Komerční prodej 17qubitového systému D-Wave a softwarové aktualizace představují běžný inženýrský pokrok, nikoliv zásadní průlom v korekci chyb na škále potřebné pro Shorův algoritmus.",
+  "sources": [
+    {
+      "title": "D-Wave completes first 17-qubit gate-model system, signs $15M sale",
+      "url": "https://mlq.ai/news/d-wave-quantum-completes-first-17-qubit-dual-rail-gate-model-system-and-signs-15m-sale-to-quantumct"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-17",
+      "shift_days": 0,
+      "target_date": "2033-11-13",
+      "reason": "Většina zpráv jsou pouze rekapitulace známých hrozeb a fámy o prolomení RSA-2048, které se nepotvrdily. Komerční prodej 17qubitového systému D-Wave a softwarové aktualizace představují běžný inženýrský pokrok, nikoliv zásadní průlom v korekci chyb na škále potřebné pro Shorův algoritmus."
+    },
     {
       "date": "2026-12-16",
       "shift_days": 0,
