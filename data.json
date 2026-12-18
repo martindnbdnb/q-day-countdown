@@ -1,19 +1,16 @@
 {
-  "last_checked": "2026-12-18T11:09:33Z",
+  "last_checked": "2026-12-18T13:59:40Z",
   "target_date": "2033-11-13T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Zprávy se zabývají náběhem post-kvantové kryptografie, bezpečnostními varováními FBI a personálními přesuny, avšak neobsahují žádný fundamentální technický průlom v oblasti fyzické korekce chyb nebo škálování logických qubitů.",
-  "sources": [
-    {
-      "title": "Quantum Codebreaking Pioneer at MIT Joins US Defense Firm as Encryption Risks Mount - Military.com",
-      "url": "https://www.military.com/quantum-codebreaking-pioneer-mit-joins-us-defense-firm-as-encryption-risks-mount"
-    },
-    {
-      "title": "Hackers are coming for quantum computers, warns the FBI - New Scientist",
-      "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/"
-    }
-  ],
+  "summary": "Dnešní zprávy obsahují pouze marketingové aktivity, investiční zprávy, bezpečnostní varování FBI a obecné akademické či vědecké články. Žádný zásadní technický průlom v oblasti logických qubitů nebo kvantové korekce chyb nebyl publikován.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-18",
+      "shift_days": 0,
+      "target_date": "2033-11-13",
+      "reason": "Dnešní zprávy obsahují pouze marketingové aktivity, investiční zprávy, bezpečnostní varování FBI a obecné akademické či vědecké články. Žádný zásadní technický průlom v oblasti logických qubitů nebo kvantové korekce chyb nebyl publikován."
+    },
     {
       "date": "2026-12-18",
       "shift_days": 0,
