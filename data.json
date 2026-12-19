@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-18T13:59:40Z",
-  "target_date": "2033-11-13T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze marketingové aktivity, investiční zprávy, bezpečnostní varování FBI a obecné akademické či vědecké články. Žádný zásadní technický průlom v oblasti logických qubitů nebo kvantové korekce chyb nebyl publikován.",
-  "sources": [],
+  "last_checked": "2026-12-19T11:09:44Z",
+  "target_date": "2033-10-30T00:00:00Z",
+  "last_shift_days": -14,
+  "summary": "Společnost Alice & Bob publikovala technické snížení nároků na logické qubity a kvantové operace pro Shorův algoritmus při faktoringu RSA-2048, což představuje významný teoretický krok vpřed.",
+  "sources": [
+    {
+      "title": "Alice & Bob cuts the cost of factoring RSA-2048 with Shor's ...",
+      "url": "https://www.northjersey.com/press-release/story/279628/alice-bob-cuts-the-cost-of-factoring-rsa-2048-with-shors-algorithm"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-19",
+      "shift_days": -14,
+      "target_date": "2033-10-30",
+      "reason": "Společnost Alice & Bob publikovala technické snížení nároků na logické qubity a kvantové operace pro Shorův algoritmus při faktoringu RSA-2048, což představuje významný teoretický krok vpřed."
+    },
     {
       "date": "2026-12-18",
       "shift_days": 0,
