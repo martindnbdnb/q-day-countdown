@@ -1,15 +1,21 @@
 {
-  "last_checked": "2026-12-19T13:22:11Z",
-  "target_date": "2033-10-30T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Zprávy se zabývají pouze firemní migrací na postkvantovou kryptografii a PR oznámieními, nikoliv fyzickým průlomem v oblasti hardwaru nebo kvantové korekce chyb.",
+  "last_checked": "2026-12-20T11:09:44Z",
+  "target_date": "2033-10-25T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Zpráva o pokročilé korekci chyb a reálných logických výpočtech na systému Helios od Quantinuum představuje mírný technický posun směrem k fault-tolerantním zařízením, zatímco zprávy o AI a prolomení RSA byly vyvráceny jako pouhý teoretický výzkum mřížkové kryptografie.",
   "sources": [
     {
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning - CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+      "title": "Everyone thinks quantum computing needs a ...",
+      "url": "https://www.instagram.com/reel/DhJQm1GvU7g"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-20",
+      "shift_days": -5,
+      "target_date": "2033-10-25",
+      "reason": "Zpráva o pokročilé korekci chyb a reálných logických výpočtech na systému Helios od Quantinuum představuje mírný technický posun směrem k fault-tolerantním zařízením, zatímco zprávy o AI a prolomení RSA byly vyvráceny jako pouhý teoretický výzkum mřížkové kryptografie."
+    },
     {
       "date": "2026-12-19",
       "shift_days": 0,
