@@ -1,15 +1,29 @@
 {
-  "last_checked": "2026-12-20T13:30:28Z",
-  "target_date": "2033-10-25T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze standardní technologické pokroky v oblasti microwave zesilovačů, PR články k post-quantum kryptografii a spekulace o AI, které nepředstavují přímý fyzikální průlom v korekci chyb logických qubitů.",
+  "last_checked": "2026-12-21T11:09:49Z",
+  "target_date": "2033-10-11T00:00:00Z",
+  "last_shift_days": -14,
+  "summary": "Pokroky v kočičích qubits od Alice & Bob snižující náklady na faktorizaci a reálná korekce chyb od IonQ a IQM představují významný krok k fault-tolerantnímu kvantovému počítání.",
   "sources": [
     {
-      "title": "A 72-year-old invention could unlock more powerful quantum computers - Science Daily",
-      "url": "http://www.sciencedaily.com/releases/2026/12/261215010444.htm"
+      "title": "How Alice & Bob Cut the Cost of Quantum Factoring",
+      "url": "https://www.youtube.com/watch?v=GmxwXM7E5bk"
+    },
+    {
+      "title": "IonQ Breakthrough: CPU-Powered Quantum Error Correction",
+      "url": "https://www.ionq.com/news/ionq-demonstrates-industrys-first-end-to-end-real-time-quantum-error-decoder"
+    },
+    {
+      "title": "IQM achieves milestone in quantum error correction, enabling fault-tolerant computing in the near-term",
+      "url": "https://iqm.tech/press-releases/iqm-achieves-milestone-in-quantum-error-correction-enabling-fault-tolerant-computing-in-the-near-term/"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-21",
+      "shift_days": -14,
+      "target_date": "2033-10-11",
+      "reason": "Pokroky v kočičích qubits od Alice & Bob snižující náklady na faktorizaci a reálná korekce chyb od IonQ a IQM představují významný krok k fault-tolerantnímu kvantovému počítání."
+    },
     {
       "date": "2026-12-20",
       "shift_days": 0,
@@ -183,12 +197,6 @@
       "shift_days": -5,
       "target_date": "2033-12-27",
       "reason": "Q-Day se mírně přiblížil kvůli reálnému pokroku v oblasti korekce chyb a úspěšnému propojení procesorů s GPU pro on-the-fly korekce (systém Helios od Quantinuum), přestože k prolomení RSA-2048 zatím nedošlo."
-    },
-    {
-      "date": "2026-12-04",
-      "shift_days": 0,
-      "target_date": "2034-01-01",
-      "reason": "Inicializace odpočtu Q-Day."
     }
   ]
 }
