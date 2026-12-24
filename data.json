@@ -1,19 +1,16 @@
 {
-  "last_checked": "2026-12-24T11:09:33Z",
+  "last_checked": "2026-12-24T14:54:42Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy sice zmiňují pokroky v oblasti chybové korekce a testbedů (např. Google Willow či testbed ProQure), ale nepřinášejí žádný nový zásadní zvrat v podobě realizace miliónu fyzických qubitů potřebných pro prolomení RSA-2048.",
-  "sources": [
-    {
-      "title": "Google willow quantum computing chip breakthrough – Breaking News & Latest Updates 2026",
-      "url": "https://thevergetoday.pages.dev/2024/12/9/24317382/google-willow-quantum-computing-chip-breakthrough"
-    },
-    {
-      "title": "Zurich Instruments' ZQCS in the 150-Qubit ProQure Testbed, Explained: Control, Decoding and the Loop That Makes Fault Tolerance Real - Ruben's Den",
-      "url": "https://rubeshan.com/zurich-instruments-zqcs-150-qubit-proqure-testbed-explained"
-    }
-  ],
+  "summary": "Dnešní zprávy přinášejí pouze obvyklé komerční novinky, politické výzvy k přechodu na postkvantovou kryptografii a obecné shrnutí hrozby Q-Day, avšak bez žádného konkrétního technického průlomu v oblasti fyzických či logických qubitů.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy přinášejí pouze obvyklé komerční novinky, politické výzvy k přechodu na postkvantovou kryptografii a obecné shrnutí hrozby Q-Day, avšak bez žádného konkrétního technického průlomu v oblasti fyzických či logických qubitů."
+    },
     {
       "date": "2026-12-24",
       "shift_days": 0,
@@ -187,12 +184,6 @@
       "shift_days": -5,
       "target_date": "2033-12-10",
       "reason": "Pokrok v oblasti kvantové korekce chyb u společnosti Quantinuum a nové efektivní metody dekódování (qLDPC a klastrové dekodéry) publikované na arXiv mírně přibližují realizaci fault-tolerantního kvantového počítání."
-    },
-    {
-      "date": "2026-12-07",
-      "shift_days": -5,
-      "target_date": "2033-12-15",
-      "reason": "Pokroky v kvantové korekci chyb u firem jako Quantinuum a IBM (v rámci programu DARPA) spolu s optimalizací qLDPC kódů mírně přibližují realizaci fault-tolerantních logických qubitů."
     }
   ]
 }
