@@ -1,10 +1,25 @@
 {
-  "last_checked": "2026-12-23T11:09:48Z",
+  "last_checked": "2026-12-24T11:09:33Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze sociální sítě, marketingové přehledy a spekulace na predikčních trzích, nikoliv hmatatelný technický průlom v oblasti logických qubitů nebo korekce chyb.",
-  "sources": [],
+  "summary": "Dnešní zprávy sice zmiňují pokroky v oblasti chybové korekce a testbedů (např. Google Willow či testbed ProQure), ale nepřinášejí žádný nový zásadní zvrat v podobě realizace miliónu fyzických qubitů potřebných pro prolomení RSA-2048.",
+  "sources": [
+    {
+      "title": "Google willow quantum computing chip breakthrough – Breaking News & Latest Updates 2026",
+      "url": "https://thevergetoday.pages.dev/2024/12/9/24317382/google-willow-quantum-computing-chip-breakthrough"
+    },
+    {
+      "title": "Zurich Instruments' ZQCS in the 150-Qubit ProQure Testbed, Explained: Control, Decoding and the Loop That Makes Fault Tolerance Real - Ruben's Den",
+      "url": "https://rubeshan.com/zurich-instruments-zqcs-150-qubit-proqure-testbed-explained"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-24",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy sice zmiňují pokroky v oblasti chybové korekce a testbedů (např. Google Willow či testbed ProQure), ale nepřinášejí žádný nový zásadní zvrat v podobě realizace miliónu fyzických qubitů potřebných pro prolomení RSA-2048."
+    },
     {
       "date": "2026-12-23",
       "shift_days": 0,
@@ -178,12 +193,6 @@
       "shift_days": -5,
       "target_date": "2033-12-15",
       "reason": "Pokroky v kvantové korekci chyb u firem jako Quantinuum a IBM (v rámci programu DARPA) spolu s optimalizací qLDPC kódů mírně přibližují realizaci fault-tolerantních logických qubitů."
-    },
-    {
-      "date": "2026-12-06",
-      "shift_days": 0,
-      "target_date": "2033-12-20",
-      "reason": "Zprávy se zabývají především virálními fámami o prolomení RSA-2048 pomocí AI a následnou panikou na trzích, nikoliv reálným fyzikálním průlomem v kvantových počítačích s korekcí chyb. Žádný ověřený pokrok v oblasti logických qubitů nebyl předložen."
     }
   ]
 }
