@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-24T14:54:42Z",
+  "last_checked": "2026-12-25T11:09:35Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy přinášejí pouze obvyklé komerční novinky, politické výzvy k přechodu na postkvantovou kryptografii a obecné shrnutí hrozby Q-Day, avšak bez žádného konkrétního technického průlomu v oblasti fyzických či logických qubitů.",
-  "sources": [],
+  "summary": "Dnešní zprávy neobsahují žádné zásadní technické průlomy v oblasti fyzických qubitů ani korekce chyb; implementace post-kvantových podpisů (např. na Canton Network) je pouhou aplikací kryptografické obrany, nikoliv posunem k prolomení RSA.",
+  "sources": [
+    {
+      "title": "Canton Network Goes Post-Quantum",
+      "url": "https://www.youtube.com/watch?v=kKhni7viPB4"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-25",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy neobsahují žádné zásadní technické průlomy v oblasti fyzických qubitů ani korekce chyb; implementace post-kvantových podpisů (např. na Canton Network) je pouhou aplikací kryptografické obrany, nikoliv posunem k prolomení RSA."
+    },
     {
       "date": "2026-12-24",
       "shift_days": 0,
@@ -178,12 +189,6 @@
       "shift_days": 0,
       "target_date": "2033-12-10",
       "reason": "Dnešní zprávy se zabývají financováním start-upů, politickými apelem a neurčitými spekulacemi o AI a kryptografii bez konkrétního technického průlomu v oblasti fyzických kvantových počítačů nebo korekce chyb."
-    },
-    {
-      "date": "2026-12-07",
-      "shift_days": -5,
-      "target_date": "2033-12-10",
-      "reason": "Pokrok v oblasti kvantové korekce chyb u společnosti Quantinuum a nové efektivní metody dekódování (qLDPC a klastrové dekodéry) publikované na arXiv mírně přibližují realizaci fault-tolerantního kvantového počítání."
     }
   ]
 }
