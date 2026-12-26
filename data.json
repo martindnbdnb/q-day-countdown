@@ -1,15 +1,16 @@
 {
-  "last_checked": "2026-12-25T11:09:35Z",
+  "last_checked": "2026-12-26T11:09:32Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy neobsahují žádné zásadní technické průlomy v oblasti fyzických qubitů ani korekce chyb; implementace post-kvantových podpisů (např. na Canton Network) je pouhou aplikací kryptografické obrany, nikoliv posunem k prolomení RSA.",
-  "sources": [
-    {
-      "title": "Canton Network Goes Post-Quantum",
-      "url": "https://www.youtube.com/watch?v=kKhni7viPB4"
-    }
-  ],
+  "summary": "Dnešní zprávy neobsahují žádné relevantní technické průlomy, recenzované studie ani překážky týkající se kvantových počítačů nebo korekce chyb. Jde o irelevantní obsah (vstupenky, tendry, recenze, doprava), proto se odhad Q-Day nemění.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-26",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy neobsahují žádné relevantní technické průlomy, recenzované studie ani překážky týkající se kvantových počítačů nebo korekce chyb. Jde o irelevantní obsah (vstupenky, tendry, recenze, doprava), proto se odhad Q-Day nemění."
+    },
     {
       "date": "2026-12-25",
       "shift_days": 0,
@@ -183,12 +184,6 @@
       "shift_days": -5,
       "target_date": "2033-12-05",
       "reason": "Atom Computing dosáhl sub-threshold výkonu s plnou end-to-end korekcí chyb na neutrálních atomech, což představuje reálný technický krok kupředu k fault-tolerantním systémům."
-    },
-    {
-      "date": "2026-12-08",
-      "shift_days": 0,
-      "target_date": "2033-12-10",
-      "reason": "Dnešní zprávy se zabývají financováním start-upů, politickými apelem a neurčitými spekulacemi o AI a kryptografii bez konkrétního technického průlomu v oblasti fyzických kvantových počítačů nebo korekce chyb."
     }
   ]
 }
