@@ -1,10 +1,16 @@
 {
-  "last_checked": "2026-12-27T11:09:32Z",
+  "last_checked": "2026-12-27T14:39:47Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy neobsahují žádné relevantní technické průlomy v oblasti kvantové korekce chyb ani vývoje algoritmů pro prolomení RSA-2048, jedná se pouze o nesouvisející společenské, sportovní a marketingové události.",
+  "summary": "Dnešní přehled zpráv neobsahuje žádné relevantní technické novinky z oblasti kvantových počítačů, korekcji chyb ani kryptografie, proto se odhad Q-Day nemění.",
   "sources": [],
   "history": [
+    {
+      "date": "2026-12-27",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní přehled zpráv neobsahuje žádné relevantní technické novinky z oblasti kvantových počítačů, korekcji chyb ani kryptografie, proto se odhad Q-Day nemění."
+    },
     {
       "date": "2026-12-27",
       "shift_days": 0,
@@ -178,12 +184,6 @@
       "shift_days": 0,
       "target_date": "2033-12-05",
       "reason": "Dnešní zprávy přinášejí pouze standardní přehledy rizik, PR tiskové zprávy o příjmech firem a obecné zmínky o post-kvantové kryptografii bez konkrétního technického průlomu v oblasti logických qubitů."
-    },
-    {
-      "date": "2026-12-11",
-      "shift_days": 0,
-      "target_date": "2033-12-05",
-      "reason": "Dnešní zprávy obsahují především finanční odhady IBM, marketingové oznámení Googlu o instalaci systému pro MIT a obecné zpravodajství o migraci na PQC. Žádný z článků nepřináší ověřený fyzikální průlom v oblasti logických qubitů či korekce chyb, který by reálně posunul datum Q-Day."
     }
   ]
 }
