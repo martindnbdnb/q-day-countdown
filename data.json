@@ -1,19 +1,16 @@
 {
-  "last_checked": "2026-12-28T11:09:31Z",
+  "last_checked": "2026-12-28T17:55:19Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze standardní varování před PQC migrací, kurzy a marketingové roadmaps, aniž by přinesly hmatatelný fyzikální průlom v oblasti korigovaných logických qubitů.",
-  "sources": [
-    {
-      "title": "2027 Tech Outlook: Project Helix Developer Hardware, NexPhone Targets and AI Security Risks",
-      "url": "https://windowsforum.com/news/2027-tech-outlook-project-helix-developer-hardware-nexphone-targets-and-ai-security-risks.458683"
-    },
-    {
-      "title": "駿HaYaO on X: \"摩根大通（J.P. Morgan）〈IBM（ $IBM）將量子業務納入財務框架，2030 年年度業務規模接近 50 億美元〉｜2026/12/13 1、評等與目標價 1）摩根大通維持 IBM（ $IB…\"",
-      "url": "https://x.com/QQ_Timmy/status/2137156980372586825"
-    }
-  ],
+  "summary": "Dnešní zprávy obsahují pouze irelevantní obsah (financie, sport, letenky, pracovní nabídky a počasí), žádný technický posun v oblasti kvantových počítačů nenastal.",
+  "sources": [],
   "history": [
+    {
+      "date": "2026-12-28",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy obsahují pouze irelevantní obsah (financie, sport, letenky, pracovní nabídky a počasí), žádný technický posun v oblasti kvantových počítačů nenastal."
+    },
     {
       "date": "2026-12-28",
       "shift_days": 0,
@@ -187,12 +184,6 @@
       "shift_days": -5,
       "target_date": "2033-11-30",
       "reason": "Google představil čip Willow s 105 fyzickými qubity a prokázal podtřídovou korekci chyb, kdy zvětšování polí snižuje chybovost namísto její kumulace."
-    },
-    {
-      "date": "2026-12-12",
-      "shift_days": 0,
-      "target_date": "2033-12-05",
-      "reason": "Dnešní zprávy obsahují pouze standardní přehledy, PR oznámení a teoretické arXiv studie o kvantové korekci chyb a kryptografii, aniž by přinesly hmatatelný, ověřený průlom v počtu logických qubitů schopných prolomit RSA-2048."
     }
   ]
 }
