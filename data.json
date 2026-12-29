@@ -1,10 +1,21 @@
 {
-  "last_checked": "2026-12-28T17:55:19Z",
+  "last_checked": "2026-12-29T15:50:56Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy obsahují pouze irelevantní obsah (financie, sport, letenky, pracovní nabídky a počasí), žádný technický posun v oblasti kvantových počítačů nenastal.",
-  "sources": [],
+  "summary": "Zprávy sice reflektují zvýšenou nervozitu na trzích a varování před nutností přechodu na post-quantum kryptografii, avšak nepřinášejí žádný nový technický průlom v oblasti fyzických či logických qubitů ani v chybové korekci, který by bezprostředně změnil časový horizont Q-Day.",
+  "sources": [
+    {
+      "title": "Big Tech Urges Urgent Shift to Post-Quantum Encryption After NSA & AI Warning (2026)",
+      "url": "https://custommapposter.com/article/big-tech-urges-urgent-shift-to-post-quantum-encryption-after-nsa-ai-warning/17859"
+    }
+  ],
   "history": [
+    {
+      "date": "2026-12-29",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Zprávy sice reflektují zvýšenou nervozitu na trzích a varování před nutností přechodu na post-quantum kryptografii, avšak nepřinášejí žádný nový technický průlom v oblasti fyzických či logických qubitů ani v chybové korekci, který by bezprostředně změnil časový horizont Q-Day."
+    },
     {
       "date": "2026-12-28",
       "shift_days": 0,
@@ -178,12 +189,6 @@
       "shift_days": -5,
       "target_date": "2033-11-25",
       "reason": "Nové odhady optimalizace algoritmů snižují nároky na hardware pro prolomení RSA-2048 pod 1 milion fyzických qubitů a francouzský program PROQCIMA posouvá chybovou korekci do další fáze."
-    },
-    {
-      "date": "2026-12-12",
-      "shift_days": -5,
-      "target_date": "2033-11-30",
-      "reason": "Google představil čip Willow s 105 fyzickými qubity a prokázal podtřídovou korekci chyb, kdy zvětšování polí snižuje chybovost namísto její kumulace."
     }
   ]
 }
