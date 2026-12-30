@@ -1,15 +1,25 @@
 {
-  "last_checked": "2026-12-29T15:50:56Z",
+  "last_checked": "2026-12-30T11:09:31Z",
   "target_date": "2033-10-11T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Zprávy sice reflektují zvýšenou nervozitu na trzích a varování před nutností přechodu na post-quantum kryptografii, avšak nepřinášejí žádný nový technický průlom v oblasti fyzických či logických qubitů ani v chybové korekci, který by bezprostředně změnil časový horizont Q-Day.",
+  "summary": "Dnešní zprávy přinášejí obvyklé předpovědi, diskuse o post-kvantové kryptografii a aktualizace roadmap firem (např. IBM a Alice & Bob), které však nepředstavují okamžitý fyzikální průlom v korekci chyb ani neposouvají dosavadní časový horizont Q-Day.",
   "sources": [
     {
-      "title": "Big Tech Urges Urgent Shift to Post-Quantum Encryption After NSA & AI Warning (2026)",
-      "url": "https://custommapposter.com/article/big-tech-urges-urgent-shift-to-post-quantum-encryption-after-nsa-ai-warning/17859"
+      "title": "IBM Quantum Starling 2029: 200 Logical Qubits, qLDPC Error Correction & Roadmap (2026)",
+      "url": "https://custommapposter.com/article/ibm-quantum-starling-2029-200-logical-qubits-qldpc-error-correction-roadmap/16171"
+    },
+    {
+      "title": "France Quantum Computing News: Alice & Bob, Pasqal & Qubit Control 2030 (Nov 2026) (2026)",
+      "url": "https://custommapposter.com/article/france-quantum-computing-news-alice-bob-pasqal-qubit-control-2030-nov-2026/16526"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-30",
+      "shift_days": 0,
+      "target_date": "2033-10-11",
+      "reason": "Dnešní zprávy přinášejí obvyklé předpovědi, diskuse o post-kvantové kryptografii a aktualizace roadmap firem (např. IBM a Alice & Bob), které však nepředstavují okamžitý fyzikální průlom v korekci chyb ani neposouvají dosavadní časový horizont Q-Day."
+    },
     {
       "date": "2026-12-29",
       "shift_days": 0,
@@ -183,12 +193,6 @@
       "shift_days": 0,
       "target_date": "2033-11-25",
       "reason": "Dnešní zprávy obsahují pouze obecné přehledy, PR články a diskuze o známých problémech error-correction a Shorova algoritmu bez konkrétního technického průlomu."
-    },
-    {
-      "date": "2026-12-12",
-      "shift_days": -5,
-      "target_date": "2033-11-25",
-      "reason": "Nové odhady optimalizace algoritmů snižují nároky na hardware pro prolomení RSA-2048 pod 1 milion fyzických qubitů a francouzský program PROQCIMA posouvá chybovou korekci do další fáze."
     }
   ]
 }
