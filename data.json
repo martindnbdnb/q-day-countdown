@@ -1,19 +1,21 @@
 {
-  "last_checked": "2026-12-31T11:09:35Z",
-  "target_date": "2033-10-09T00:00:00Z",
-  "last_shift_days": -2,
-  "summary": "Pokroky v oblasti reálné korekce chyb (IonQ, Infleqtion) a optimalizace hloubky kvantových obvodů (TUM) mírně zvyšují tempo vývoje fault-tolerantních systémů.",
+  "last_checked": "2026-12-31T15:25:13Z",
+  "target_date": "2033-10-04T00:00:00Z",
+  "last_shift_days": -5,
+  "summary": "Publikace nové metody SOGRAND pro korekci chyb (MIT/Northeastern) snižuje chybovost v simulacích 100krát, což mírně přibližuje realizaci stabilních logických qubitů.",
   "sources": [
     {
-      "title": "2027 Outlook: Eleven Predictions for AI, China and Global Markets",
-      "url": "https://genuineimpact.substack.com/p/2027-outlook-eleven-predictions-for"
-    },
-    {
-      "title": "Munich Researchers Cut Quantum Circuit Depth With Movable Logical Qubits — The Times of Innovation",
-      "url": "https://timesofinnovation.com/articles/munich-researchers-cut-quantum-circuit-depth-with-movable-logical-qubits"
+      "title": "100x Fewer Quantum Errors? How SOGRAND Decoding Works (MIT & Northeastern) (2026)",
+      "url": "https://custommapposter.com/article/100x-fewer-quantum-errors-how-sogrand-decoding-works-mit-northeastern/16215"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "shift_days": -5,
+      "target_date": "2033-10-04",
+      "reason": "Publikace nové metody SOGRAND pro korekci chyb (MIT/Northeastern) snižuje chybovost v simulacích 100krát, což mírně přibližuje realizaci stabilních logických qubitů."
+    },
     {
       "date": "2026-12-31",
       "shift_days": -2,
@@ -187,12 +189,6 @@
       "shift_days": -5,
       "target_date": "2033-11-20",
       "reason": "Pokroky v potlačování chyb na povrchových kódech (Google) a revidované, nižší odhady počtu qubitů nutných k prolomení šifrování mírně přibližují reálný Q-Day."
-    },
-    {
-      "date": "2026-12-13",
-      "shift_days": 0,
-      "target_date": "2033-11-25",
-      "reason": "Dnešní zprávy nepřinášejí žádný nový experimentální průlom v oblasti logických qubitů ani v praktickém prolomení RSA-2048, jde o standardní diskuze, starší predikce a obecné zmínky o korekci chyb."
     }
   ]
 }
