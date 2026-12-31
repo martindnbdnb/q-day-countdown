@@ -1,19 +1,25 @@
 {
-  "last_checked": "2026-12-30T11:09:31Z",
-  "target_date": "2033-10-11T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní zprávy přinášejí obvyklé předpovědi, diskuse o post-kvantové kryptografii a aktualizace roadmap firem (např. IBM a Alice & Bob), které však nepředstavují okamžitý fyzikální průlom v korekci chyb ani neposouvají dosavadní časový horizont Q-Day.",
+  "last_checked": "2026-12-31T11:09:35Z",
+  "target_date": "2033-10-09T00:00:00Z",
+  "last_shift_days": -2,
+  "summary": "Pokroky v oblasti reálné korekce chyb (IonQ, Infleqtion) a optimalizace hloubky kvantových obvodů (TUM) mírně zvyšují tempo vývoje fault-tolerantních systémů.",
   "sources": [
     {
-      "title": "IBM Quantum Starling 2029: 200 Logical Qubits, qLDPC Error Correction & Roadmap (2026)",
-      "url": "https://custommapposter.com/article/ibm-quantum-starling-2029-200-logical-qubits-qldpc-error-correction-roadmap/16171"
+      "title": "2027 Outlook: Eleven Predictions for AI, China and Global Markets",
+      "url": "https://genuineimpact.substack.com/p/2027-outlook-eleven-predictions-for"
     },
     {
-      "title": "France Quantum Computing News: Alice & Bob, Pasqal & Qubit Control 2030 (Nov 2026) (2026)",
-      "url": "https://custommapposter.com/article/france-quantum-computing-news-alice-bob-pasqal-qubit-control-2030-nov-2026/16526"
+      "title": "Munich Researchers Cut Quantum Circuit Depth With Movable Logical Qubits — The Times of Innovation",
+      "url": "https://timesofinnovation.com/articles/munich-researchers-cut-quantum-circuit-depth-with-movable-logical-qubits"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "shift_days": -2,
+      "target_date": "2033-10-09",
+      "reason": "Pokroky v oblasti reálné korekce chyb (IonQ, Infleqtion) a optimalizace hloubky kvantových obvodů (TUM) mírně zvyšují tempo vývoje fault-tolerantních systémů."
+    },
     {
       "date": "2026-12-30",
       "shift_days": 0,
@@ -187,12 +193,6 @@
       "shift_days": 0,
       "target_date": "2033-11-25",
       "reason": "Dnešní zprávy nepřinášejí žádný nový experimentální průlom v oblasti logických qubitů ani v praktickém prolomení RSA-2048, jde o standardní diskuze, starší predikce a obecné zmínky o korekci chyb."
-    },
-    {
-      "date": "2026-12-13",
-      "shift_days": 0,
-      "target_date": "2033-11-25",
-      "reason": "Dnešní zprávy obsahují pouze obecné přehledy, PR články a diskuze o známých problémech error-correction a Shorova algoritmu bez konkrétního technického průlomu."
     }
   ]
 }
