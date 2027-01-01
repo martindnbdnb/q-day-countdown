@@ -1,15 +1,16 @@
 {
-  "last_checked": "2026-12-31T15:25:13Z",
+  "last_checked": "2027-01-01T11:09:26Z",
   "target_date": "2033-10-04T00:00:00Z",
-  "last_shift_days": -5,
-  "summary": "Publikace nové metody SOGRAND pro korekci chyb (MIT/Northeastern) snižuje chybovost v simulacích 100krát, což mírně přibližuje realizaci stabilních logických qubitů.",
-  "sources": [
-    {
-      "title": "100x Fewer Quantum Errors? How SOGRAND Decoding Works (MIT & Northeastern) (2026)",
-      "url": "https://custommapposter.com/article/100x-fewer-quantum-errors-how-sogrand-decoding-works-mit-northeastern/16215"
-    }
-  ],
+  "last_shift_days": 0,
+  "summary": "Dnešní zprávy neobsahují žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny články se týkají nesouvisejících oblastí, jako je medicína, legislativa a energetika.",
+  "sources": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "shift_days": 0,
+      "target_date": "2033-10-04",
+      "reason": "Dnešní zprávy neobsahují žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny články se týkají nesouvisejících oblastí, jako je medicína, legislativa a energetika."
+    },
     {
       "date": "2026-12-31",
       "shift_days": -5,
@@ -183,12 +184,6 @@
       "shift_days": -2,
       "target_date": "2033-11-18",
       "reason": "Nové studie na arXivu týkající se optimalizace dekodérů pro povrchové kódy a kvantových lokálně opravitelných kódů mírně posouvají vpřed efektivitu korekce chyb, zbytek zpráv tvoří běžné mediální analýzy a PR."
-    },
-    {
-      "date": "2026-12-14",
-      "shift_days": -5,
-      "target_date": "2033-11-20",
-      "reason": "Pokroky v potlačování chyb na povrchových kódech (Google) a revidované, nižší odhady počtu qubitů nutných k prolomení šifrování mírně přibližují reálný Q-Day."
     }
   ]
 }
