@@ -1,10 +1,16 @@
 {
-  "last_checked": "2027-01-01T11:09:26Z",
+  "last_checked": "2027-01-01T15:53:36Z",
   "target_date": "2033-10-04T00:00:00Z",
   "last_shift_days": 0,
-  "summary": "Dnešní zprávy neobsahují žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny články se týkají nesouvisejících oblastí, jako je medicína, legislativa a energetika.",
+  "summary": "Dnešní přehled zpráv neobsahuje žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny zprávy se týkají nesouvisejících témat, proto zůstává odhad Q-Day beze změny.",
   "sources": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "shift_days": 0,
+      "target_date": "2033-10-04",
+      "reason": "Dnešní přehled zpráv neobsahuje žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny zprávy se týkají nesouvisejících témat, proto zůstává odhad Q-Day beze změny."
+    },
     {
       "date": "2027-01-01",
       "shift_days": 0,
@@ -178,12 +184,6 @@
       "shift_days": 0,
       "target_date": "2033-11-18",
       "reason": "Dnešní zprávy obsahují buď sociální sítě a spekulace bez technického základu, nebo obecné přehledové články a standardní inženýrské milníky, které nepředstavují bezprostřední průlom v oblasti logických qubitů a korekce chyb nutné pro prolomení RSA-2048."
-    },
-    {
-      "date": "2026-12-15",
-      "shift_days": -2,
-      "target_date": "2033-11-18",
-      "reason": "Nové studie na arXivu týkající se optimalizace dekodérů pro povrchové kódy a kvantových lokálně opravitelných kódů mírně posouvají vpřed efektivitu korekce chyb, zbytek zpráv tvoří běžné mediální analýzy a PR."
     }
   ]
 }
