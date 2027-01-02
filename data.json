@@ -1,10 +1,25 @@
 {
-  "last_checked": "2027-01-01T15:53:36Z",
-  "target_date": "2033-10-04T00:00:00Z",
-  "last_shift_days": 0,
-  "summary": "Dnešní přehled zpráv neobsahuje žádné relevantní technické průlomy v oblasti kvantových počítačů, korekce chyb ani kryptografie. Všechny zprávy se týkají nesouvisejících témat, proto zůstává odhad Q-Day beze změny.",
-  "sources": [],
+  "last_checked": "2027-01-02T11:09:30Z",
+  "target_date": "2033-09-30T00:00:00Z",
+  "last_shift_days": -4,
+  "summary": "Zprávy o pokrocích v kvantové korekci chyb (vysoká věrnost logických qubitů u Quantinuum a překonání 'break-even' bodu u Googlu) mírně urychlují reálný vývoj chybově korigovaných systémů.",
+  "sources": [
+    {
+      "title": "Quantinuum Smashes Quantum Computing Record! 10x Error Correction Breakthrough (2027)",
+      "url": "https://custommapposter.com/article/quantinuum-smashes-quantum-computing-record-10x-error-correction-breakthrough/16296"
+    },
+    {
+      "title": "AI quantum error decoding superconducting chips: Google Willow explained - EON TECH / EONSR",
+      "url": "https://eonsr.com/en/ai-quantum-error-decoding-superconducting-chips-what-googles-willow-really-changes"
+    }
+  ],
   "history": [
+    {
+      "date": "2027-01-02",
+      "shift_days": -4,
+      "target_date": "2033-09-30",
+      "reason": "Zprávy o pokrocích v kvantové korekci chyb (vysoká věrnost logických qubitů u Quantinuum a překonání 'break-even' bodu u Googlu) mírně urychlují reálný vývoj chybově korigovaných systémů."
+    },
     {
       "date": "2027-01-01",
       "shift_days": 0,
@@ -178,12 +193,6 @@
       "shift_days": -5,
       "target_date": "2033-11-13",
       "reason": "Pokrok v reálném dekódování chyb pomocí GPU u společnosti Quantinuum a stabilní výsledky povrchových kódů naznačují postupné zrychlování vývoje chybově odolných systémů."
-    },
-    {
-      "date": "2026-12-15",
-      "shift_days": 0,
-      "target_date": "2033-11-18",
-      "reason": "Dnešní zprávy obsahují buď sociální sítě a spekulace bez technického základu, nebo obecné přehledové články a standardní inženýrské milníky, které nepředstavují bezprostřední průlom v oblasti logických qubitů a korekce chyb nutné pro prolomení RSA-2048."
     }
   ]
 }
