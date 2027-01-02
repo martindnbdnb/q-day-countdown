@@ -1,19 +1,16 @@
 {
-  "last_checked": "2027-01-02T11:09:30Z",
+  "last_checked": "2027-01-02T14:38:25Z",
   "target_date": "2033-09-30T00:00:00Z",
-  "last_shift_days": -4,
-  "summary": "Zprávy o pokrocích v kvantové korekci chyb (vysoká věrnost logických qubitů u Quantinuum a překonání 'break-even' bodu u Googlu) mírně urychlují reálný vývoj chybově korigovaných systémů.",
-  "sources": [
-    {
-      "title": "Quantinuum Smashes Quantum Computing Record! 10x Error Correction Breakthrough (2027)",
-      "url": "https://custommapposter.com/article/quantinuum-smashes-quantum-computing-record-10x-error-correction-breakthrough/16296"
-    },
-    {
-      "title": "AI quantum error decoding superconducting chips: Google Willow explained - EON TECH / EONSR",
-      "url": "https://eonsr.com/en/ai-quantum-error-decoding-superconducting-chips-what-googles-willow-really-changes"
-    }
-  ],
+  "last_shift_days": 0,
+  "summary": "Dnešní zprávy se zabývají standardními tématy migrace na postkvantovou kryptografii a marketingovými plány blockchainových sítí, aniž by přinesly jakýkoliv ověřený fyzikální průlom v oblasti korigovaných logických qubitů.",
+  "sources": [],
   "history": [
+    {
+      "date": "2027-01-02",
+      "shift_days": 0,
+      "target_date": "2033-09-30",
+      "reason": "Dnešní zprávy se zabývají standardními tématy migrace na postkvantovou kryptografii a marketingovými plány blockchainových sítí, aniž by přinesly jakýkoliv ověřený fyzikální průlom v oblasti korigovaných logických qubitů."
+    },
     {
       "date": "2027-01-02",
       "shift_days": -4,
@@ -187,12 +184,6 @@
       "shift_days": 0,
       "target_date": "2033-11-13",
       "reason": "Zprávy obsahují pouze marketingové nástroje (Q-Day clock), sociální sítě a obecné vzdělávací články o Shorově algoritmu bez doloženého fyzikálního průlomu v oblasti chybou korektovaných logických qubitů pro RSA-2048."
-    },
-    {
-      "date": "2026-12-16",
-      "shift_days": -5,
-      "target_date": "2033-11-13",
-      "reason": "Pokrok v reálném dekódování chyb pomocí GPU u společnosti Quantinuum a stabilní výsledky povrchových kódů naznačují postupné zrychlování vývoje chybově odolných systémů."
     }
   ]
 }
